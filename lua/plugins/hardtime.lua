@@ -6,6 +6,10 @@ return {
       "MunifTanjim/nui.nvim",
     },
     event = "VeryLazy", -- Lazy load for performance
-    opts = {},
+    opts = {
+      disabled_filetypes = {
+        "markdown",
+      },
+    },
   },
 }
